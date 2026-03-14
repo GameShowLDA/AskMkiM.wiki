@@ -12,3 +12,4 @@
 - [База данных и настройки](09-database-and-settings)
 - [Служебные подсистемы](10-support-systems)
 - [Точки расширения](11-extension-points)
+- [Алгоритмы исполнителей команд](12-command-executor-algorithms)

@@ -40,6 +40,7 @@
 9. [База данных и настройки](09-database-and-settings)
 10. [Служебные подсистемы](10-support-systems)
 11. [Точки расширения](11-extension-points)
+12. [Алгоритмы исполнителей команд](12-command-executor-algorithms)
 
 ## Карта системы
 
